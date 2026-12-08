@@ -1,9 +1,9 @@
 {
     "username": "aayushidhurandhar",
-    "total_questions": 4137,
+    "total_questions": 4138,
     "total_easy": 979,
     "total_medium": 2160,
-    "total_hard": 998,
+    "total_hard": 999,
     "solved_all": 535,
     "solved_easy": 142,
     "solved_medium": 317,
@@ -148,7 +148,6 @@
         "1787011200": 1,
         "1787443200": 2,
         "1791244800": 1,
-        "1765152000": 8,
         "1765584000": 16
     }
 }
